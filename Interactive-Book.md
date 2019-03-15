@@ -23,3 +23,4 @@ The goal for GSoC is to cover as much content as possible. The GSoC project will
 1. The ideal candidate is one who has good English and a good grasp on basic digital electronics. 
 1. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. 
 1. The candidate is also asked to research on possible tools which can be used to build the book or propose building a custom tool and details regarding the same. 
+1. Pictures/Descriptions of how you vision the book to be
