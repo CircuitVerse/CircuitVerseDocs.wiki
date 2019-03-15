@@ -1,20 +1,24 @@
 One of the initiatives that we would like to undertake is to create an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. 
 
-The primary goal is to develop an opensource book which teaches digital logic design. This means that professors and students all over the world should read and contribute to the same. 
+The primary goal is to develop an opensource book which teaches digital logic design. This means that professors and students all over the world should read and contribute to the same. The book should make little assumptions about the knowledge of the reader.
 
 Note that [docs.circuitverse.org](docs.circuitverse.org) is different and is the documentation of CircuitVerse elements and features and very little emphasis on Digital Logic Design.  
 
-### Level 1 of interactive book 
-1. Should have an framework which allows an easy way to contribute to the book, ideally all content should be written directly in markdown and rendered automatically by GitHub pages. We would prefer not to have a server for this. 
-1. Basic concepts - gates, latches, flipflops, FSMs etc to be covered in depth. 
+### Level 1 of the interactive book 
+1. Should have a framework which allows an easy way to contribute to the book, ideally all content should be written directly in markdown and rendered automatically by GitHub pages. We would prefer not to have a server for this. 
+1. Concepts to be covered 
+   * Binary Numbers, gates
+   * Combinational Logic - Kmaps, X and Z states, Timing Analysis 
+   * Sequential Logic - latches, flipflops, FSMs etc to be covered in depth. 
+   * Computational blocks - ALU, Shifters, Rotators etc 
 
-### Level 2 of interactive book 
+### Level 2 of the interactive book 
 1. Advanced Digital Logic Topics
 1. User features like bookmarks 
 1. Questions, exercises etc 
 
 ### GSoC Plan and Proposal
-The goal for gsoc is to cover as much content as possible. The GSoC project will be about 80% content and 20% setup of the framework. 
+The goal for GSoC is to cover as much content as possible. The GSoC project will be about 80% content and 20% setup of the framework. We hope to complete level 1 of the project as much as possible. 
 
 1. The ideal candidate is one who has good English and a good grasp on basic digital electronics. 
 1. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. 
