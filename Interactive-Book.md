@@ -14,4 +14,8 @@ Note that [docs.circuitverse.org](docs.circuitverse.org) is different and is the
 1. Questions, exercises etc 
 
 ### GSoC Plan and Proposal
-The goal for gsoc is to cover as much content as possible. The GSoC project will be about 80% content and 20% setup of the framework. The ideal candidate is one who has good English and a good grasp on basic digital electronics. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. The candidate is also asked to research on possible tools which can be used to build the book or propose building a custom tool and details regarding the same. 
+The goal for gsoc is to cover as much content as possible. The GSoC project will be about 80% content and 20% setup of the framework. 
+
+1. The ideal candidate is one who has good English and a good grasp on basic digital electronics. 
+1. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. 
+1. The candidate is also asked to research on possible tools which can be used to build the book or propose building a custom tool and details regarding the same. 
