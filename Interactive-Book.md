@@ -9,8 +9,9 @@ Note that [docs.circuitverse.org](docs.circuitverse.org) is different and is the
 1. Basic concepts - gates, latches, flipflops, FSMs etc to be covered in depth. 
 
 ### Level 2 of interactive book 
+1. Advanced Digital Logic Topics
 1. User features like bookmarks 
 1. Questions, exercises etc 
 
 ### GSoC Plan and Proposal
-The goal for gsoc is to cover as much content as possible. The GSoC project will be about 80% content and 20% setup of the framework. The ideal candidate is one who has good English and a good grasp on basic digital electronics. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. 
+The goal for gsoc is to cover as much content as possible. The GSoC project will be about 80% content and 20% setup of the framework. The ideal candidate is one who has good English and a good grasp on basic digital electronics. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. The candidate is also asked to research on possible tools which can be used to build the book or propose building a custom tool and details regarding the same. 
