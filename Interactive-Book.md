@@ -5,7 +5,7 @@ The primary goal is to develop an opensource book which teaches digital logic de
 Note that [docs.circuitverse.org](docs.circuitverse.org) is different and is the documentation of CircuitVerse elements and features and very little emphasis on Digital Logic Design.  
 
 ### Level 1 of the interactive book 
-1. Should have a framework which allows an easy way to contribute to the book, ideally all content should be written directly in markdown and rendered automatically by GitHub pages. We would prefer not to have a server for this. 
+1. Should have a framework which allows an easy way to contribute to the book, ideally all content should be written directly in markdown and rendered automatically by GitHub pages or a similar service. We would prefer not to have a server for this. 
 1. Concepts to be covered 
    * Binary Numbers, gates
    * Combinational Logic - Kmaps, X and Z states, Timing Analysis 
@@ -24,4 +24,5 @@ The goal for GSoC is to cover as much content as possible. The GSoC project will
 1. The ideal candidate is one who has good English and a good grasp on basic digital electronics. 
 1. It is recommended that candidates solve as many issues in this repository so that we can guage their documentation skills. 
 1. The candidate is also asked to research on possible tools which can be used to build the book or propose building a custom tool and details regarding the same. 
-1. Pictures/Descriptions of how you vision the book to be
+1. Pictures/Descriptions of how you vision the book to be.
+1. Books and resources you will refer to for writing content for the book. 
