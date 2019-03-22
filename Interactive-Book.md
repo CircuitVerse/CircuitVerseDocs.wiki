@@ -4,6 +4,8 @@ The primary goal is to develop an opensource book which teaches digital logic de
 
 Note that [docs.circuitverse.org](docs.circuitverse.org) is different and is the documentation of CircuitVerse elements and features and very little emphasis on Digital Logic Design.  
 
+Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. 
+
 ### Level 1 of the interactive book 
 1. Should have a framework which allows an easy way to contribute to the book, ideally all content should be written directly in markdown and rendered automatically by GitHub pages or a similar service. We would prefer not to have a server for this. We ask students to explore alternatives and we are open to suggestions. The primary requirement is that other content contributors should be able to contribute with minimum knowledge of programming.
 1. Mechanism to support multiple languages - support i18n capability 
