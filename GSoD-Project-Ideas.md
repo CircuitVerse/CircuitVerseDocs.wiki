@@ -1,7 +1,7 @@
 GSoD Project Ideas
 https://developers.google.com/season-of-docs/docs/project-ideas
 
-# GSoC'19 Project List
+# Project List
 
 Welcome to the projects page. We encourage candidates to come up with their own project idea. We want candidates to note that details of project 5 are in the CircuitVerseDocs repository. Candidates should note that some of the projects are small and they may be expected to do more work beyond their chosen project. 
 
