@@ -1,3 +1,8 @@
+
+# What we do
+
+CircuitVerse is an easy to use digital logic circuit simulator which aims at providing a platform to create, share and learn digital circuits. It can run on almost any device without the need for installing any software. The platform has been designed for use by students, professionals and hobbyists alike. The vision is to develop a community around the platform which will aid students to self-learn digital logic design. Apart from the simulator, users can create, learn, collaborate and share their work. CircuitVerse is currently used by several universities worldwide since it provides features for teachers to create groups and host assignments on the platform.
+
 ![logo](https://developers.google.com/season-of-docs/images/logo/SeasonofDocs_Logo_SecondaryGrey_300ppi.png)
 
 **Organization** - CircuitVerse.org 
@@ -7,6 +12,7 @@
 **Email** - [support@circuitverse.org](mailto:support@circuitverse.org)
 
 **GitHub** - [CircuitVerse](https://github.com/CircuitVerse)
+
 
 
 # Project List
