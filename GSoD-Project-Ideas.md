@@ -51,8 +51,7 @@ The CircuitVerse code base has evolved rapidly over time. There is going to be a
 **Difficulty:** Easy
 
 ### Brief Explanation: 
-CircuitVerse currently has a usage/getting started documentation - [docs.circuitverse.org](http://docs.circuitverse.org/). Currently, user documentation has been developed by the community. The candidate will work on improving the quality of content. The candidate will uniformize the documentation, correct any grammatical mistakes etc. Further, the candidate is expected to develop tutorials and documentation for specific features. If the candidate can port the documentation for multiple languages, it will be a bonus. 
-
+CircuitVerse currently has a usage/getting started documentation - [docs.circuitverse.org](http://docs.circuitverse.org/). Currently, user documentation has been developed by the community. The candidate will work on improving the quality of content. The candidate will uniformize the documentation, correct any grammatical mistakes etc. Further, the candidate is expected to develop tutorials and documentation for specific features. The goal is to provide an improved user experience and more accessible information architecture. 
 ### Expected results
    * Uniformize documentation
    * Getting started tutorials
