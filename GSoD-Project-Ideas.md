@@ -1,8 +1,12 @@
+![logo](https://developers.google.com/season-of-docs/images/logo/SeasonofDocs_Logo_SecondaryGrey_300ppi.png)
+
 **Organization** - CircuitVerse.org 
 
 **Website** - [CircuitVerse.org](https://circuitverse.org/)
 
 **Email** - [support@circuitverse.org](mailto:support@circuitverse.org)
+
+**GitHub** - [CircuitVerse](https://github.com/CircuitVerse)
 
 
 # Project List
