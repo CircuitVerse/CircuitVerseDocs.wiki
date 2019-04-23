@@ -13,7 +13,9 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 
 ### Brief Explanation: 
 
-With advances in technology, we no longer need to go to a physical classroom to learn. CircuitVerse aims to provide a virtual classroom environment where one can self learn digital logic design. One of the initiatives that we would like to undertake is to create an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. Note that this project is also a candidate project for GSoC. However, the GSoD time period starts after GSoC. So, if the project is selected for both GSoC and GSoD, then during GSoC, the foundation for the book will be laid (Content management system) with basic content and the GSoD candidate will continue working on the documentation and content of the book. 
+With advances in technology, we no longer need to go to a physical classroom to learn. CircuitVerse aims to provide a virtual classroom environment where one can self learn digital logic design. One of the initiatives that we would like to undertake is to create an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. 
+
+Note that this project is also a candidate project for GSoC. However, the GSoD time period starts after GSoC. So, if the project is selected for both GSoC and GSoD, then during GSoC, the foundation for the book will be laid (Content management system) with basic content and the GSoD candidate will continue working on the documentation and content of the book. 
 
 Read Details at https://github.com/CircuitVerse/CircuitVerseDocs/wiki/Interactive-Book
 
