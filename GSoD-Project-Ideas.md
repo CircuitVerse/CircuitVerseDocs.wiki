@@ -44,35 +44,23 @@ The CircuitVerse code base has evolved rapidly over time. There is going to be a
 
 **Knowledge/Skills Involved:** JavaScript, Technical Documentation
 
-**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
+**Mentor:** [Fabio Pintos](http://github.com/fpintos/)
 
-## Project 3 - CircuitVerse Usage Documentation 
+## Project 3 - CircuitVerse User Documentation 
 
 **Difficulty:** Easy
 
 ### Brief Explanation: 
-Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalisability of circuits.
-
-Features to be implemented are:
-* Testbench creator suite 
-  * Test cases by truth-table
-  * Timing specification
-  * Other test configurations 
-* Create, share test benches similar to projects
-* Integrate test benches with the simulator 
-* Run tests within the simulator and generate correctness report
-* Testbench - assignment integration
+CircuitVerse currently has a usage/getting started documentation - [docs.circuitverse.org](http://docs.circuitverse.org/). Currently, user documentation has been developed by the community. The candidate will work on improving the quality of content. The candidate will uniformize the documentation, correct any grammatical mistakes etc. Further, the candidate is expected to develop tutorials and documentation for specific features. If the candidate can port the documentation for multiple languages, it will be a bonus. 
 
 ### Expected results
-   * TestBench Suite
-   * Testbench - simulator integration
-   * Test report generator
+   * Uniformize documentation
+   * Getting started tutorials
+   * Usage documentation for specific features
 
-**Knowledge/Skills Involved:** JavaScript, Rails, Digital Logic Design, Testing
+**Knowledge/Skills Involved:** Basic Digital Logic Design, Content writing
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
-
-* [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview)
 
 
 
