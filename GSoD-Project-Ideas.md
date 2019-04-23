@@ -1,3 +1,8 @@
+**Organization** - CircuitVerse.org 
+
+**Website** - [CircuitVerse.org](https://circuitverse.org/)
+
+**Email** - [support@circuitverse.org](mailto:support@circuitverse.org)
 
 
 # Project List
